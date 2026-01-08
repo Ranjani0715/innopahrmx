@@ -1,0 +1,5 @@
+{
+  "name": "InnoPharmX",
+  "description": "An agentic AI decision-support platform for drug repurposing, integrating scientific, regulatory, IP, and market intelligence to evaluate feasibility.",
+  "requestFramePermissions": []
+}
